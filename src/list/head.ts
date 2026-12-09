@@ -1,4 +1,4 @@
-import type { List } from './list'
+import type { List } from './list.ts'
 
 /**
  * Gets the first element of list T.

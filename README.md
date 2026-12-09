@@ -2,6 +2,8 @@
 
 Collection of small TypeScript type utilities for boolean logic, set operations, tuples, objects, and higher-kinded type plumbing.
 
+Requires TypeScript 6 or later, with `moduleResolution` set to `bundler` or `nodenext`.
+
 The list below assumes `import type $ from '@escapace/typelevel'` and names each utility by its full path from that import.
 
 ## Assert

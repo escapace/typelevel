@@ -1,4 +1,4 @@
-import type { Equal } from '../type/equal'
+import type { Equal } from '../type/equal.ts'
 
 /**
  * Returns True if T is unknown.

@@ -1,2 +1,2 @@
-export * from './boolean'
-export * from './intersection'
+export * from './boolean.ts'
+export * from './intersection.ts'

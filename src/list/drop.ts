@@ -1,6 +1,6 @@
-import type { Tail } from './tail'
-import type { Head } from './head'
-import type { Cons } from './prepend'
+import type { Tail } from './tail.ts'
+import type { Head } from './head.ts'
+import type { Cons } from './prepend.ts'
 
 /**
  * Creates a slice of list T with N elements dropped from the beginning.

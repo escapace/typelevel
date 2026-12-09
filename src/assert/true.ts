@@ -1,5 +1,5 @@
-import type { True as TRUE } from '../boolean-algebra/values'
-import type { Equal } from '../type/equal'
+import type { True as TRUE } from '../boolean-algebra/values.ts'
+import type { Equal } from '../type/equal.ts'
 
 /**
  * Asserts that T is True.

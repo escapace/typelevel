@@ -34,22 +34,22 @@ pre-commit:
       run: pnpm install
       stage_fixed: true
 
-    eslint:
+    esclint:
       exclude:
         - pnpm-lock.yaml
         - vendor/**
       glob: '*.{js,mjs,cjs,ts,mts,cts,yml,yaml,json,toml}'
       priority: 4
-      run: pnpm exec eslint --no-warn-ignored --fix {staged_files}
+      run: pnpm exec esclint --fix {staged_files}
       stage_fixed: true
 
-    prettier:
+    oxfmt:
       exclude:
         - pnpm-lock.yaml
         - vendor/**
       glob: '*.{js,mjs,cjs,ts,mts,cts,yml,yaml,json,md}'
       priority: 5
-      run: pnpm exec prettier --no-error-on-unmatched-pattern --ignore-unknown --write {staged_files}
+      run: pnpm exec oxfmt --no-error-on-unmatched-pattern {staged_files}
       stage_fixed: true
 
     build:

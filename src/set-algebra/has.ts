@@ -1,5 +1,5 @@
-import type { Not } from '../boolean-algebra/not'
-import type { Never } from '../is/never'
+import type { Not } from '../boolean-algebra/not.ts'
+import type { Never } from '../is/never.ts'
 
 /**
  * Returns True if B has any value in A.

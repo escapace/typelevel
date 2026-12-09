@@ -1,4 +1,4 @@
-import type { False, True } from '../boolean-algebra/values'
+import type { False, True } from '../boolean-algebra/values.ts'
 
 /**
  * Asserts strict equality of A and B.

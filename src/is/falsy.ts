@@ -1,4 +1,4 @@
-import type { False, True } from '../boolean-algebra/values'
+import type { False, True } from '../boolean-algebra/values.ts'
 
 /**
  * Returns True if T is falsy.
@@ -18,7 +18,7 @@ export type Falsy<T> = T extends ''
           ? True
           : T extends boolean
             ? False | True
-            : // eslint-disable-next-line typescript/no-invalid-void-type
+            : // oxlint-disable-next-line typescript/no-invalid-void-type
               T extends null | undefined | void
               ? True
               : never

@@ -1,4 +1,4 @@
-import type { False, True } from './values'
+import type { False, True } from './values.ts'
 
 /**
  * Returns True if exactly one (but not both) of A, B is true.

@@ -1,6 +1,6 @@
-import type { False, True } from './values'
-import type { Not } from './not'
-import type { Xor } from './xor'
+import type { False, True } from './values.ts'
+import type { Not } from './not.ts'
+import type { Xor } from './xor.ts'
 
 /**
  * Returns True if both A and B are identical.

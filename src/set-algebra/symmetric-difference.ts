@@ -1,5 +1,5 @@
-import type { Difference } from './difference'
-import type { Union } from './union'
+import type { Difference } from './difference.ts'
+import type { Union } from './union.ts'
 
 /**
  * Returns a set of elements belonging to one but not both of two given sets.

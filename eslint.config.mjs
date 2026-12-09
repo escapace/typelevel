@@ -1,10 +1,3 @@
-import { escapace } from 'eslint-config-escapace'
+import { escapace } from 'oxlint-config-escapace/eslint'
 
-export default escapace({
-  typescript: {
-    rules: {
-      'typescript/no-empty-object-type': 'off',
-      'typescript/no-explicit-any': 'off',
-    },
-  },
-})
+export default escapace()

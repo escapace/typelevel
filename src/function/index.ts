@@ -1,2 +1,2 @@
-export * from './argument'
-export * from './arguments'
+export * from './argument.ts'
+export * from './arguments.ts'

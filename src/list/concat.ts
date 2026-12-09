@@ -1,4 +1,4 @@
-import type { List } from './list'
+import type { List } from './list.ts'
 
 /**
  * Returns a new list concatenating A and B

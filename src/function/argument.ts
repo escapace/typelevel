@@ -1,4 +1,4 @@
-import type { Cons } from '../list/prepend'
+import type { Cons } from '../list/prepend.ts'
 
 /**
  * Get the N-th argument of a function.

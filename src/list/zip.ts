@@ -1,7 +1,7 @@
-import type { Tail } from './tail'
-import type { Reverse } from './reverse'
-import type { Head } from './head'
-import type { Cons } from './prepend'
+import type { Tail } from './tail.ts'
+import type { Reverse } from './reverse.ts'
+import type { Head } from './head.ts'
+import type { Cons } from './prepend.ts'
 
 /**
  * Creates an list of grouped elements, the first of which contains the first

@@ -1,5 +1,11 @@
 {
   "compilerOptions": {
+    "declaration": true,
+    "declarationDir": "lib/types",
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+    "isolatedDeclarations": true,
+    "noEmit": false,
     "rootDir": "./src"
   },
   "exclude": ["**/*.test-d.ts", "**/*.tst.*"],

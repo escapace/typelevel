@@ -1,4 +1,4 @@
-import type { False, True } from './values'
+import type { False, True } from './values.ts'
 
 /**
  * Returns False if T is True, and True if T is False.

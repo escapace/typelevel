@@ -1,5 +1,5 @@
-import type { False, True } from '../boolean-algebra/values'
-import type { Equal } from '../type/equal'
+import type { False, True } from '../boolean-algebra/values.ts'
+import type { Equal } from '../type/equal.ts'
 
 /**
  * Returns True if B is a subset of A.

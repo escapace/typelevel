@@ -269,7 +269,7 @@ expect(0).type.toBe<$.Has<'d' | 'f', 'a' | 'b' | 'c'>>()
 // $ExpectType "1"
 expect(1).type.toBe<$.Has<'c' | 'f', 'a' | 'b' | 'c'>>()
 
-/* eslint-disable typescript/no-invalid-void-type */
+/* oxlint-disable typescript/no-invalid-void-type */
 
 expect(1).type.toBe<$.Is.Never<never>>()
 expect(0).type.toBe<$.Is.Never<any>>()

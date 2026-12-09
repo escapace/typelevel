@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "skipLibCheck": false
+  },
+  "extends": "./tsconfig.tstyche.json",
+  "include": ["src/index.tst.ts"]
+}

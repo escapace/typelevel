@@ -1,6 +1,6 @@
-import type { If } from '../type/if'
-import type { Unknown } from '../is/unknown'
-import type { List } from './list'
+import type { If } from '../type/if.ts'
+import type { Unknown } from '../is/unknown.ts'
+import type { List } from './list.ts'
 
 type LU<T extends List> = T extends readonly [...infer _, infer U]
   ? U

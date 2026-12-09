@@ -1,6 +1,6 @@
-import type { Tail } from './tail'
-import type { Cons } from './prepend'
-import type { Head } from './head'
+import type { Tail } from './tail.ts'
+import type { Cons } from './prepend.ts'
+import type { Head } from './head.ts'
 
 export type Reverse<L extends any[], X extends any[] = []> = {
   0: X

@@ -1,2 +1,2 @@
-import * as $ from './namespace'
+import * as $ from './namespace.ts'
 export default $

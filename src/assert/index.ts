@@ -1,2 +1,2 @@
-export * from './true'
-export * from './false'
+export * from './true.ts'
+export * from './false.ts'

@@ -15,13 +15,14 @@
     "@escapace/typelevel": "link:",
     "@ls-lint/ls-lint": "2.3.1",
     "eslint": "10.12.0",
-    "eslint-config-escapace": "5.20.4",
     "lefthook": "2.1.17",
-    "prettier": "3.9.9",
-    "prettier-config-escapace": "1.2.2",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "oxlint-config-escapace": "0.2.0",
+    "oxlint-tsgolint": "7.0.2009",
     "syncpack": "15.3.3",
     "tstyche": "7.2.5",
-    "typescript": "6.0.3"
+    "typescript": "7.0.2"
   },
   "devEngines": {
     "packageManager": {
@@ -42,15 +43,15 @@
   },
   "repository": "escapace/typelevel",
   "scripts": {
-    "build": "rm -rf lib/types && tsc -p tsconfig-build.json --emitDeclarationOnly --declarationDir lib/types",
-    "format": "syncpack format && eslint --no-warn-ignored --fix && prettier --no-error-on-unmatched-pattern -uw .",
-    "lint": "ls-lint --config .ls-lint.yaml && eslint",
+    "build": "rm -rf lib/types && tsc -p tsconfig-build.json",
+    "format": "syncpack format && esclint --fix && oxfmt",
+    "lint": "ls-lint --config .ls-lint.yaml && esclint --deny-warnings",
     "ls-lint": "ls-lint --config .ls-lint.yaml",
     "pack": "pnpm-pack package --pack-destination lib",
     "prepare": "lefthook install",
     "syncpack": "syncpack fix && syncpack format",
-    "test": "tstyche",
-    "typecheck": "tsc --noEmit"
+    "test": "tstyche && tstyche --tsconfig ./tsconfig.nodenext.json",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.json --module nodenext --moduleResolution nodenext && tsc -p tsconfig-build.json --noEmit"
   },
   "sideEffects": false,
   "type": "module",

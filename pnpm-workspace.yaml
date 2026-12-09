@@ -1,3 +1,7 @@
+allowBuilds:
+  esbuild: true
+  lefthook: true
+  oxc-resolver: true
 blockExoticSubdeps: true
 childConcurrency: 1
 minimumReleaseAge: 10080
@@ -29,10 +33,6 @@ minimumReleaseAgeExclude:
   - syncpack-linux-x64-musl
   - syncpack-windows-arm64
   - syncpack-windows-x64
-onlyBuiltDependencies:
-  - esbuild
-  - lefthook
-  - oxc-resolver
 strictDepBuilds: true
 trustPolicy: no-downgrade
 trustPolicyExclude:

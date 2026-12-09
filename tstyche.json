@@ -1,4 +1,5 @@
 {
   "$schema": "https://tstyche.org/schemas/config.json",
+  "target": "6.0.3",
   "tsconfig": "./tsconfig.tstyche.json"
 }
