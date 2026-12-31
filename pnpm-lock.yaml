@@ -225,8 +225,8 @@ importers:
         specifier: 15.6.0
         version: 15.6.0
       tstyche:
-        specifier: 7.2.5
-        version: 7.2.5(typescript@7.0.2)
+        specifier: 8.0.0
+        version: 8.0.0(typescript@7.0.2)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -1760,12 +1760,12 @@ packages:
     resolution: {integrity: sha512-jBrmx4lYmaC9k/mgPbylxs7kBUxHtD8256up+HjLaDFfXScKJQyil+SWXSvhAtT7XHo+yTVlpB81PGmHP8oLSQ==}
     engines: {node: ^20.0.0 || >=22.0.0}
 
-  tstyche@7.2.5:
-    resolution: {integrity: sha512-FlC7XYKNfvti6345d5Bpf/U6zZ98y3btlwbtrzeiIotVYeaO4ysq0s4pnkF9cLkWfjnP4Hm+Fq+TXNsfF8EVaA==}
-    engines: {node: '>=22'}
+  tstyche@8.0.0:
+    resolution: {integrity: sha512-4h222mHLRoged6T32DfzG80zPbZ+amUpxKONpakktWwQwvwYqzCdw9p7QH+l4rmAZtJUKPksVI9i7ypBJITxyA==}
+    engines: {node: '>=24'}
     hasBin: true
     peerDependencies:
-      typescript: '>=5.4'
+      typescript: '>=5.4 <7.0 || >=7.1'
     peerDependenciesMeta:
       typescript:
         optional: true
@@ -3240,7 +3240,7 @@ snapshots:
 
   tinypool@2.2.0: {}
 
-  tstyche@7.2.5(typescript@7.0.2):
+  tstyche@8.0.0(typescript@7.0.2):
     optionalDependencies:
       typescript: 7.0.2
 

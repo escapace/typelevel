@@ -21,7 +21,7 @@
     "oxlint-config-escapace": "0.3.1",
     "oxlint-tsgolint": "7.1.2000",
     "syncpack": "15.6.0",
-    "tstyche": "7.2.5",
+    "tstyche": "8.0.0",
     "typescript": "7.0.2"
   },
   "devEngines": {
